@@ -5,9 +5,11 @@ import dotenv from "dotenv"
 import mongoose from "mongoose"
 import {v2 as cloudinary} from "cloudinary"
 import imageRoute from "./Routes/ImageRoutes.js"
+import bodyParser from "body-parser"
 
 const app = express();
 
+app.use(bodyParser.json({limit: "50mb"}));
 app.use(morgan("dev"))
 
 dotenv.config()
