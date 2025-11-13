@@ -1,6 +1,6 @@
 import { Router } from "express";
 import {v2 as cloudinary} from "cloudinary"
-import Image from "../Model/ImageModel.js";
+import Image from "../../Model/ImageModel.js";
 
 const ImageRoute = Router();
 
